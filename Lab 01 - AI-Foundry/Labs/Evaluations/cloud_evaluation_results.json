@@ -1,0 +1,8 @@
+{
+  "evaluation_name": "1031eb1d-7c73-4b50-b312-ff9d5bded868",
+  "status": "NotStarted",
+  "project_endpoint": "https://ai-foundry-585.services.ai.azure.com/api/projects/firstProject",
+  "dataset_id": "azureai://accounts/ai-foundry-585/projects/firstProject/data/health-fitness-dataset-1781171737/versions/1.0",
+  "timestamp": 1781171750,
+  "evaluation_id": "1031eb1d-7c73-4b50-b312-ff9d5bded868"
+}
